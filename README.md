@@ -1,29 +1,29 @@
-# 🚀 Sensor Monitor & Calibration System (GUI)
+# Sensor Monitor & Calibration System (GUI)
 
 ![Visual Studio](https://img.shields.io/badge/Visual%20Studio-2022-purple.svg)
 ![C#](https://img.shields.io/badge/Language-C%23-blue.svg)
 ![.NET](https://img.shields.io/badge/Framework-.NET%204.7.2%2F6.0-green.svg)
 ![License](https://img.shields.io/badge/License-MIT-yellow.svg)
 
-## 📌 Introduction
+## Introduction
 This is a specialized Graphical User Interface (GUI) application developed using **C# WinForms**. It serves as a central dashboard that receives data from sensors via an MCU, visualizes real-time measurements, logs data, and provides a precise 2-point calibration toolset.
 
 ---
 
-## 🛠 Core Features
+## Core Features
 
-### 1. 🖥 Real-time Monitoring (Monitor)
+### 1. Real-time Monitoring (Monitor)
 A minimalist and intuitive interface focusing on real-time measurement parameters:
 * **Temperature:** 0 - 100°C (Thermistor)
 * **Angle:** 0 - 300° (Potentiometer)
 * **Speed:** 0 - 500 RPM (Encoder)
 
-### 2. 📊 Data Logging
+### 2. Data Logging
 * **Format:** Automatically exports data to `.csv` or `.txt` files.
 * **Mechanism:** Periodic data saving (Default: every 10 seconds) with timestamps.
 * **Location:** Data is centrally managed in the `/data` directory.
 
-### 3. 🎯 Calibration System
+### 3. Calibration System
 Provides a dedicated interface for the **2-point calibration** process to eliminate system errors:
 * **Zero Calibration:** Sets the baseline value when there is no input (zero-point).
 * **Span Calibration:** Calculates the slope based on a maximum reference point (e.g., a 5kg standard weight).
@@ -31,7 +31,7 @@ Provides a dedicated interface for the **2-point calibration** process to elimin
 
 ---
 
-## 📂 Repository Structure
+## Repository Structure
 The project is organized into functional modules:
 
 ```text
